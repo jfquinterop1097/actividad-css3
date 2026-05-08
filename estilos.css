@@ -1,0 +1,47 @@
+body{
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+/* Título principal */
+#titulo{
+    text-align: center;
+    color: darkblue;
+}
+
+/* Texto */
+.texto{
+    font-size: 18px;
+}
+
+/* Caja */
+.caja{
+    background-color: white;
+    padding: 20px;
+    border: 2px solid black;
+    width: 300px;
+    margin: 20px;
+}
+
+/* Modelo de caja en párrafos */
+p{
+    margin: 20px;
+    padding: 15px;
+    border: 2px solid gray;
+}
+
+/* Sección integradora */
+.contenedor{
+    background-color: white;
+    border: 3px solid darkblue;
+    margin: 30px;
+    padding: 20px;
+    width: 400px;
+}
+
+/* Imagen */
+img{
+    margin-top: 15px;
+    padding: 10px;
+    border: 2px solid black;
+}
